@@ -1,0 +1,5 @@
+{
+    "cmake.sourceDirectory": "E:/work/training/microcontrollers/BlinkingVS/src/core",
+    "cortex-debug.stlinkPath": "E:/programs/CubeIDE/STM32CubeIDE_2.0.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.stlink-gdb-server.win32_2.2.300.202509021040/tools/bin/ST-LINK_gdbserver.exe",
+    "cortex-debug.stm32cubeprogrammer": "E:/programs/CubePROG/bin"
+}

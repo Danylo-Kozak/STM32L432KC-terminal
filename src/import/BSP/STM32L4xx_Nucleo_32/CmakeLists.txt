@@ -1,0 +1,5 @@
+target_sources (${ProjectName} PRIVATE 
+    "stm32l4xx_nucleo_32.c"
+)
+
+target_include_directories (${ProjectName} PUBLIC ".")
